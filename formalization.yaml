@@ -26,3 +26,30 @@ sources:
     relationship: "formalizes"
     author_endorsement: "authored"
     note: "Exact certificate formalized in this repository."
+
+status:
+  scope: "Proves PalomarBase.C_31a_lb_v2.c31a_lb_v2_master_certificate in Solution.lean without importing Challenge.lean, using only [propext, Classical.choice, Quot.sound] and zero sorry."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  main_results:
+    - declaration: "PalomarBase.C_31a_lb_v2.c31a_lb_v2_master_certificate"
+      file: "Solution.lean"
+      sorry_count: 0
+      axioms:
+        - "propext"
+        - "Classical.choice"
+        - "Quot.sound"
+      comparator_config: "comparator.json"
+
+review:
+  status: "unreviewed"
+  notes: "Not independently peer-reviewed."
+
+automation:
+  methods:
+    - method: "agent"
+      prompting_notes: "Prepared with AI assistance under Nakul Tiruviluamala direction, review, and verification."
