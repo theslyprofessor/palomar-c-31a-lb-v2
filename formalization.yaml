@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Lean 4 proof of optimization constant C_31a_lb_v2"
+  description: "Lean 4.36.0 + Mathlib formalization certifying C_31a_lb_v2 for Terence Tao optimizationproblems constant 31a."
+  authors:
+    - "Nakul Tiruviluamala"
+  license: "MIT"
+  responsible_maintainers:
+    - "Nakul Tiruviluamala"
+
+classification:
+  arxiv:
+    - "math.CA"
+  msc2020:
+    - "26D15"
+
+sources:
+  - title: "Certificate for C_31a_lb_v2"
+    authors:
+      - "Nakul Tiruviluamala"
+    id: "https://github.com/theslyprofessor/opt-certs-2026-12/tree/059163751e408b5b9ebebb0ce750ddda023480d0/C_31a_lb_v2"
+    type: "other"
+    location: "https://github.com/theslyprofessor/opt-certs-2026-12/tree/059163751e408b5b9ebebb0ce750ddda023480d0/C_31a_lb_v2"
+    relationship: "formalizes"
+    author_endorsement: "authored"
+    note: "Exact certificate formalized in this repository."
